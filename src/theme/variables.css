@@ -1,0 +1,37 @@
+:root {
+  /* Fondo y texto (modo claro) */
+  --ion-background-color: #f6f7fb;
+  --ion-text-color: #111827;
+
+  /* Superficies */
+  --ion-card-background: #ffffff;
+  --ion-item-background: #ffffff;
+  --ion-toolbar-background: #ffffff;
+
+  /* Bordes/sombras suaves */
+  --ion-color-step-50: #f3f4f6;
+  --ion-color-step-100: #e5e7eb;
+
+  /* Primary (naranja del branding) */
+  --ion-color-primary: #f59e0b;
+  --ion-color-primary-rgb: 245, 158, 11;
+  --ion-color-primary-contrast: #111827;
+  --ion-color-primary-contrast-rgb: 17, 24, 39;
+  --ion-color-primary-shade: #d97706;
+  --ion-color-primary-tint: #fbbf24;
+
+  /* Secondary (para botones outline tipo “Eventos”) */
+  --ion-color-secondary: #334155;
+  --ion-color-secondary-rgb: 51, 65, 85;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #2b3747;
+  --ion-color-secondary-tint: #475569;
+}
+
+/* ✅ Hace visible el icono del date picker en fondos claros (Chrome/Edge) */
+ion-input[type="date"] input::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  opacity: 0.85;
+  cursor: pointer;
+}
